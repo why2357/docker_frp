@@ -1,0 +1,6 @@
+bindPort = 7000                    # frp 服务端口
+auth.token = "fengyun"             # 客户端连接密码
+
+webServer.port = 7500              # 管理面板端口
+webServer.user = "admin"
+webServer.password = "18281828"

@@ -1,0 +1,12 @@
+serverAddr="111.231.75.244"
+serverPort= 7000
+auth.token ="fengyun" # 与服务端一致
+
+[[proxies]]
+name ="SQL"
+type ="tcp"
+localIP="127.0.0.1"
+localPort=22# 内网服务端口
+remotePort =8022# 公网访问端口
+
+
